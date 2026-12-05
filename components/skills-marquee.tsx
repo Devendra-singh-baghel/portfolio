@@ -15,10 +15,12 @@ import {
   siNextdotjs,
   siNodedotjs,
   siPostgresql,
+  siRazorpay,
   siReact,
   siReacthookform,
   siReactrouter,
   siRedux,
+  siRender,
   siSequelize,
   siTailwindcss,
   siTypescript,
@@ -69,6 +71,7 @@ const BACKEND_ITEMS: readonly MarqueeItem[] = [
   { label: "Mongoose", icon: siMongoose },
   { label: "JWT authentication", icon: siJsonwebtokens },
   { label: "Bcrypt.js", icon: Lock },
+  { label: "Razorpay", icon: siRazorpay },
 ] as const;
 
 const TOOLS_ITEMS: readonly MarqueeItem[] = [
@@ -77,6 +80,8 @@ const TOOLS_ITEMS: readonly MarqueeItem[] = [
   { label: "Cloudinary", icon: siCloudinary },
   { label: "Vite", icon: siVite },
   { label: "Vercel", icon: siVercel },
+  { label: "Render", icon: siRender },
+  { label: "MongoDB Atlas", icon: siMongodb },
   { label: "VS Code", icon: VscodeIcon },
   { label: "Claude", icon: siClaude },
   { label: "Antigravity", icon: AntigravityIcon },

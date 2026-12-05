@@ -29,6 +29,7 @@ export const skillGroups: readonly SkillGroup[] = [
       "Mongoose",
       "JWT authentication",
       "Bcrypt",
+      "Razorpay",
     ],
   },
   {
@@ -39,6 +40,8 @@ export const skillGroups: readonly SkillGroup[] = [
       "Cloudinary",
       "Vite",
       "Vercel",
+      "Render",
+      "MongoDB Atlas",
       "VS Code",
       "Claude",
       "Antigravity",
